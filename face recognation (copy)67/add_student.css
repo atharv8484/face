@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    background: linear-gradient(45deg, #e4e7f6, #7592e1, #84c8da, #5c5ce7, #e285ec);
+    background-size: 300% 300%;
+    animation: background_animation 5s ease-in-out infinite;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 1vw;
+}
+
+.student_name_title_block {
+    /* font-size: 2vw; */
+    /* background: linear-gradient(45deg, #00C2FF 30%, #FF3131 30%, white, #00C2FF 70%, #FF3131 70%); */
+    color: white;
+    /* width: fit-content; */
+    /* -webkit-text-fill-color: transparent; */
+    /* -webkit-background-clip: text; */
+    -webkit-text-stroke-width: .03vw;
+    -webkit-text-stroke-color: black;
+    font-size: 2.5vw;
+    /* border: solid; */
+    background-size: 300% 300%;
+    animation: background_animation 6s ease-in-out infinite;
+}
+
+.student_biodata_card_block {
+    border: solid .1vw;
+    border-radius: 1vw;
+    width: 80%;
+    height: 70%;
+    padding: 1vw;
+    display: flex;
+    background: rgba(255, 255, 255, 0.747);
+}
+
+.card_biodata_block1 {
+    /* border: solid; */
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1vw;
+
+}
+
+.card_biodata_mini_block {
+    display: flex;
+    align-items: center;
+    font-size: 2.3vw;
+}
+
+.card_biodata_mini_block input {
+    font-size: 2vw;
+    border-radius: .5vw;
+    border: solid .1vw;
+}
+
+.card_biodata_block2 {
+    /* border: solid; */
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card_biodata_image_block {
+    /* width: 50%;
+    height: 70%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card_biodata_image_block img {
+    border: solid .1vw;
+    border-radius: 1vw;
+    width: 90%;
+    height: fit-content;
+}
+
+.card_biodata_btn button {
+    font-size: 3vw;
+    padding: 0.5vw 1vw;
+    transition-duration: .3s;
+    border: solid .1vw black;
+    border-radius: .5vw;
+    background-color: white;
+}
+
+.card_biodata_btn button:hover {
+    background: black;
+    transition-duration: .3s;
+    color: white;
+}
+
+@keyframes background_animation {
+    0% {
+        background-position: 0 50%;
+
+    }
+
+    50% {
+        background-position: 100% 50%;
+
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    main {
+        gap: 4vw;
+
+    }
+
+    .student_name_title_block {
+        font-size: 5vw;
+    }
+
+    .student_biodata_card_block {
+        width: 90%;
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+        height: fit-content;
+        gap: 5vw;
+        padding: 2vw;
+    }
+
+    .card_biodata_block1 {
+        width: 90%;
+
+    }
+
+    .card_biodata_mini_block {
+        font-size: 4vw;
+    }
+
+    .card_biodata_mini_block input {
+        font-size: 4vw;
+    }
+
+    .card_biodata_block2 {
+        width: 80%;
+    }
+
+    .card_biodata_btn button {
+        font-size: 10vw;
+        border-radius: 1vw;
+    }
+}
